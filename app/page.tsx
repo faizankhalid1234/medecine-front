@@ -84,8 +84,8 @@ export default function Home() {
     setSyncing(true)
     setSyncMsg('')
     try {
-      const res = await api.medicines.syncFda(30)
-      setSyncMsg(res.message || `Added ${res.added} medicines from FDA`)
+      const res = await api.medicines.syncFda(30) as { message?: string; added?: number }
+      setSyncMsg(res.message || `Added ${res.added ?? 0} medicines from FDA`)
       fetchMedicines()
     } catch (err: any) {
       setSyncMsg(err?.message || 'Sync failed')
