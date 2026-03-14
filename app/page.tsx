@@ -8,7 +8,7 @@ import SearchBar from '@/components/SearchBar'
 import Hero from '@/components/Hero'
 import { api } from '@/lib/api'
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api'
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://medecine-back.vercel.app/api'
 
 interface Medicine {
   _id: string

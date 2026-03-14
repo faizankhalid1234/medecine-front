@@ -1,4 +1,4 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://medecine-back.vercel.app/api';
 
 async function handleResponse<T>(r: Response): Promise<T> {
   const data = await r.json().catch(() => ({}));

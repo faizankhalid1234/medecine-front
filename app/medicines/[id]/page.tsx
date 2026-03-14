@@ -7,7 +7,7 @@ import axios from 'axios'
 import { getMedicineImageUrl } from '@/lib/api'
 import { useCart } from '@/context/CartContext'
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api'
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://medecine-back.vercel.app/api'
 
 interface Medicine {
   _id: string
